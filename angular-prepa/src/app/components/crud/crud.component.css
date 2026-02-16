@@ -15,9 +15,9 @@
 }
 
 .lang-circle.selected {
-  background-color: #0d6efd;
+  background-color: #fb0d41;
   color: white;
-  border-color: #0d6efd;
+  border-color: #df111f;
 }
 
 .cursor-pointer {
